@@ -54,7 +54,7 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     # Add user sources here
-    Task/src/tsk_test.cpp
+    Task/mecanum_wheel_task.cpp
 )
 
 # Add include paths
